@@ -81,13 +81,13 @@ Antes de iniciar, certifique-se de possuir:
 Caso esteja utilizando Git, execute:
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/igorblacconaro/RefuseIt-python.git
 ```
 
 Entre no diretório do projeto:
 
 ```bash
-cd NOME_DO_REPOSITORIO
+cd RefuseIt-python
 ```
 
 ### 3. Criar o ambiente virtual
